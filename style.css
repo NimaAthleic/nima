@@ -1,0 +1,55 @@
+body{
+    font-family: Tahoma, sans-serif;
+    margin: 0%;
+    padding: 0%;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+header{
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+section{
+    padding: 20px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.medal-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.medal-card{
+    background-color: #ffd700;
+    padding: 20px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+#conact{
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0% 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#conact h2{
+    text-align: center;
+}
